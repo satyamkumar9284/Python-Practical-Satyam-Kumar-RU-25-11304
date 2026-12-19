@@ -1,0 +1,58 @@
+[
+    {
+        "ID": "S01",
+        "Name": "Aarav",
+        "Branch": "CSE",
+        "Score": 88,
+        "Status": "Pass"
+    },
+    {
+        "ID": "S02",
+        "Name": "Riya",
+        "Branch": "AIML",
+        "Score": 92,
+        "Status": "Pass"
+    },
+    {
+        "ID": "S03",
+        "Name": "Kabir",
+        "Branch": "CSE",
+        "Score": 67,
+        "Status": "Pass"
+    },
+    {
+        "ID": "S04",
+        "Name": "Meera",
+        "Branch": "ECE",
+        "Score": 74,
+        "Status": "Pass"
+    },
+    {
+        "ID": "S05",
+        "Name": "Ishaan",
+        "Branch": "AIML",
+        "Score": 81,
+        "Status": "Pass"
+    },
+    {
+        "ID": "S08",
+        "Name": "Sara",
+        "Branch": "AIML",
+        "Score": 96,
+        "Status": "Pass"
+    },
+    {
+        "ID": "S09",
+        "Name": "Arjun",
+        "Branch": "ECE",
+        "Score": 63,
+        "Status": "Pass"
+    },
+    {
+        "ID": "S10",
+        "Name": "Diya",
+        "Branch": "CSE",
+        "Score": 77,
+        "Status": "Pass"
+    }
+]
